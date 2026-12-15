@@ -105,11 +105,11 @@ LANDMARKS: list[LM] = [
         [("union-station-photo", "Union Station Washington DC.jpg")],
     ),
     LM(
-        "metro-station",
-        "Coffered vault (prefer Metro Center), train on platform if possible",
-        ["Category:Washington_Metro", "Category:Washington_Metro_stations"],
-        ["Metro Center station Washington", "WMATA train platform coffered ceiling"],
-        [("metro-center-train", "Metro Center from Shady Grove side with train.jpg"), ("metro-smithsonian", "DC Metro-Smithsonian.jpg")],
+        "metro-smithsonian",
+        "Smithsonian station: Mall entrance, escalators, platform vault, train on platform",
+        ["Category:Washington_Metro"],
+        ["Smithsonian station WMATA platform", "Smithsonian Metro station Washington"],
+        [("smithsonian-dc-metro", "DC Metro-Smithsonian.jpg"), ("smithsonian-station-wide", "Smithsonian Station.jpg")],
     ),
     LM(
         "national-cathedral",

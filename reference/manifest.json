@@ -83,7 +83,7 @@
     "path": "reference/washington-monument/crowd-at-base-of-washington-monument-washington-.jpg",
     "commons_title": "Crowd at base of Washington Monument, Washington, D.C. LOC hec.07474.jpg",
     "title": "Crowd at base of Washington Monument, Washington, D.C. LOC hec.07474",
-    "author": "Harris &amp; Ewing Collection",
+    "author": "Harris Ewing Collection",
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:Crowd_at_base_of_Washington_Monument,_Washington,_D.C._LOC_hec.07474.jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 85",
@@ -93,7 +93,7 @@
     "path": "reference/washington-monument/dining-on-rooftop-washington-monument-in-backgro.jpg",
     "commons_title": "Dining on rooftop; Washington monument in background LOC hec.13464.jpg",
     "title": "Dining on rooftop; Washington monument in background LOC hec.13464",
-    "author": "Harris &amp; Ewing Collection",
+    "author": "Harris Ewing Collection",
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:Dining_on_rooftop;_Washington_monument_in_background_LOC_hec.13464.jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 85",
@@ -143,7 +143,7 @@
     "path": "reference/washington-monument/market-washington-monument-in-background-loc-hec.jpg",
     "commons_title": "Market; Washington Monument in background LOC hec.09974.jpg",
     "title": "Market; Washington Monument in background LOC hec.09974",
-    "author": "Harris &amp; Ewing Collection",
+    "author": "Harris Ewing Collection",
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:Market;_Washington_Monument_in_background_LOC_hec.09974.jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 85",
@@ -313,7 +313,7 @@
     "path": "reference/white-house/white-house-north-portico-loc-hec-14801-jpg.jpg",
     "commons_title": "WHITE HOUSE. NORTH PORTICO LOC hec.14801.jpg",
     "title": "WHITE HOUSE. NORTH PORTICO LOC hec.14801",
-    "author": "Harris &amp; Ewing Collection",
+    "author": "Harris Ewing Collection",
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:WHITE_HOUSE._NORTH_PORTICO_LOC_hec.14801.jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 85",
@@ -553,7 +553,7 @@
     "path": "reference/pentagon/10-0030592-sdasm-misc-image-pentagon-1941-539590.jpg",
     "commons_title": "10 0030592 SDASM Misc Image - Pentagon 1941 (53959083875).jpg",
     "title": "10 0030592 SDASM Misc Image - Pentagon 1941 (53959083875)",
-    "author": "San Diego Air &amp; Space Museum Archives",
+    "author": "San Diego Air Space Museum Archives",
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:10_0030592_SDASM_Misc_Image_-_Pentagon_1941_(53959083875).jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 85",
@@ -566,8 +566,8 @@
     "author": "United States Air Force",
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:148th_FW_over_the_Pentagon.jpg",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 1074922
+    "changes": "Re-encoded locally to JPEG quality 80 (under 1 MB target)",
+    "bytes": 980830
   },
   {
     "path": "reference/pentagon/1950s-pentagon-postcard-jpg.jpg",
@@ -577,7 +577,7 @@
     "license": "Public domain",
     "source_url": "https://commons.wikimedia.org/wiki/File:1950s_Pentagon_Postcard.jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 75",
-    "bytes": 1000557
+    "bytes": 970717
   },
   {
     "path": "reference/pentagon/aerial-photograph-of-the-pentagon-jpg.jpg",
@@ -618,16 +618,6 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_Pentagon,_Washington,_D.C.,_May_15,_2023.jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 85",
     "bytes": 734056
-  },
-  {
-    "path": "reference/pentagon/an-aerial-view-of-the-pentagon-dpla-2bad8af34014.jpg",
-    "commons_title": "An aerial view of the Pentagon - DPLA - 2bad8af340141770c277509bf649c466.jpeg",
-    "title": "<div class=\"fn\">\nAn aerial view of the Pentagon</div>",
-    "author": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_the_Pentagon_-_DPLA_-_2bad8af340141770c277509bf649c466.jpeg",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 627972
   },
   {
     "path": "reference/rosslyn-skyline/rosslyn-skyline-across-potomac-panoramio-jpg.jpg",
@@ -790,86 +780,6 @@
     "bytes": 132725
   },
   {
-    "path": "reference/metro-station/metro-center-wmata-station-jpg.jpg",
-    "commons_title": "Metro Center (WMATA station).JPG",
-    "title": "Metro Center (WMATA station)",
-    "author": "Shujenchang",
-    "license": "[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Center_(WMATA_station).JPG",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 497461
-  },
-  {
-    "path": "reference/metro-station/metro-center-wmata-station-sign-jpg.jpg",
-    "commons_title": "Metro Center (WMATA station) sign.JPG",
-    "title": "Metro Center (WMATA station) sign",
-    "author": "Beno\u00eet Prieur",
-    "license": "[CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Center_(WMATA_station)_sign.JPG",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 601245
-  },
-  {
-    "path": "reference/metro-station/wmata-metro-center-station-img-6458a-50103179267.jpg",
-    "commons_title": "WMATA Metro Center Station IMG 6458a (50103179267).jpg",
-    "title": "WMATA Metro Center Station IMG 6458a (50103179267)",
-    "author": "Elvert Barnes",
-    "license": "[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)",
-    "source_url": "https://commons.wikimedia.org/wiki/File:WMATA_Metro_Center_Station_IMG_6458a_(50103179267).jpg",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 430323
-  },
-  {
-    "path": "reference/metro-station/metro-center-train.jpg",
-    "commons_title": "Metro Center from Shady Grove side with train.jpg",
-    "title": "Metro Center from Shady Grove side with train",
-    "author": "Ben Schumin",
-    "license": "[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Center_from_Shady_Grove_side_with_train.jpg",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 372491
-  },
-  {
-    "path": "reference/metro-station/metro-center-station-dc-jpg.jpg",
-    "commons_title": "Metro Center station, DC.JPG",
-    "title": "Metro Center station, DC",
-    "author": "AgnosticPreachersKid",
-    "license": "[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Center_station,_DC.JPG",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 630382
-  },
-  {
-    "path": "reference/metro-station/metro-center-station-washington-dc-17447255043-j.jpg",
-    "commons_title": "Metro Center station, Washington DC (17447255043).jpg",
-    "title": "Metro Center station, Washington DC (17447255043)",
-    "author": "Jeremy Segrott from Cardiff, Wales, UK",
-    "license": "[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Center_station,_Washington_DC_(17447255043).jpg",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 460023
-  },
-  {
-    "path": "reference/metro-station/metro-center-station-washington-dc-18067813195-j.jpg",
-    "commons_title": "Metro Center station, Washington DC (18067813195).jpg",
-    "title": "Metro Center station, Washington DC (18067813195)",
-    "author": "Jeremy Segrott from Cardiff, Wales, UK",
-    "license": "[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Center_station,_Washington_DC_(18067813195).jpg",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 451901
-  },
-  {
-    "path": "reference/metro-station/metro-center-station-1980s-postcard-jpg.jpg",
-    "commons_title": "Metro Center station 1980s postcard.jpg",
-    "title": "Metro Center station 1980s postcard",
-    "author": "Unknown authorUnknown author",
-    "license": "Public domain",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Center_station_1980s_postcard.jpg",
-    "changes": "Resized to max 2000px long edge; JPEG quality 85",
-    "bytes": 157242
-  },
-  {
     "path": "reference/national-cathedral/2009-05-10-5853-washington-dc-national-cathedral.jpg",
     "commons_title": "2009 05 10 - 5853 - Washington DC - National Cathedral (3848453199).jpg",
     "title": "2009 05 10 - 5853 - Washington DC - National Cathedral (3848453199)",
@@ -948,5 +858,85 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:2009_05_10_-_5872-5873_-_Washington_DC_-_National_Cathedral_(3848678433).jpg",
     "changes": "Resized to max 2000px long edge; JPEG quality 85",
     "bytes": 518938
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-mall-entrance.jpg",
+    "commons_title": "Smithsonian (WMATA station).JPG",
+    "title": "Smithsonian (WMATA station)",
+    "author": "Shujenchang",
+    "license": "[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smithsonian_(WMATA_station).JPG",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 485504
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-station-wide.jpg",
+    "commons_title": "Smithsonian Station.jpg",
+    "title": "Smithsonian Station",
+    "author": "Ben Schumin",
+    "license": "[CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smithsonian_Station.jpg",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 641762
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-dc-metro.jpg",
+    "commons_title": "DC Metro-Smithsonian.jpg",
+    "title": "DC Metro-Smithsonian",
+    "author": "LCDetwiler",
+    "license": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DC_Metro-Smithsonian.jpg",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 676344
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-platform-lines.jpg",
+    "commons_title": "Smithsonian Station, Washington, DC, Blue, Silver, and Orange Line Platform.jpg",
+    "title": "Smithsonian Station, Washington, DC, Blue, Silver, and Orange Line Platform",
+    "author": "Greyfiveys",
+    "license": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smithsonian_Station,_Washington,_DC,_Blue,_Silver,_and_Orange_Line_Platform.jpg",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 692366
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-train-orange-line.jpg",
+    "commons_title": "Orange Line Train in Smithsonian Station.jpg",
+    "title": "Orange Line Train in Smithsonian Station",
+    "author": "Mint0ri",
+    "license": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Orange_Line_Train_in_Smithsonian_Station.jpg",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 392003
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-vault-roof-detail.jpg",
+    "commons_title": "Detail of Roof at Smithsonian Metro Station - Washington - DC - USA (46851671975).jpg",
+    "title": "Detail of Roof at Smithsonian Metro Station - Washington - DC - USA (46851671975)",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Detail_of_Roof_at_Smithsonian_Metro_Station_-_Washington_-_DC_-_USA_(46851671975).jpg",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 396202
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-mall-pylon.jpg",
+    "commons_title": "Smithsonian Metro pylon.jpg",
+    "title": "Smithsonian Metro pylon",
+    "author": "AgnosticPreachersKid",
+    "license": "[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smithsonian_Metro_pylon.jpg",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 308312
+  },
+  {
+    "path": "reference/metro-smithsonian/smithsonian-station-sign.jpg",
+    "commons_title": "Smithsonian Station Sign, Washington, DC.jpg",
+    "title": "Smithsonian Station Sign, Washington, DC",
+    "author": "Greyfiveys",
+    "license": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smithsonian_Station_Sign,_Washington,_DC.jpg",
+    "changes": "Resized to max 2000px long edge; JPEG quality 85",
+    "bytes": 692371
   }
 ]

@@ -114,7 +114,7 @@ Exterior reference images for 3D modeling (Wikimedia Commons). See [CREDITS.md](
 
 **Gaps:** None noted.
 
-## `pentagon/` (8 photos)
+## `pentagon/` (7 photos)
 
 **Match:** Aerial five rings + facade
 
@@ -126,9 +126,9 @@ Exterior reference images for 3D modeling (Wikimedia Commons). See [CREDITS.md](
 - `aerial-view-of-the-pentagon-arlington-va-3828503.jpg`
 - `aerial-view-of-the-pentagon-memorial-24446298718.jpg`
 - `an-aerial-view-of-the-pentagon-washington-d-c-ma.jpg`
-- `an-aerial-view-of-the-pentagon-dpla-2bad8af34014.jpg`
 
-**Gaps:** None noted.
+**Gaps:**
+- Removed DPLA-sourced aerial (`an-aerial-view-of-the-pentagon-dpla-2bad8af34014.jpg`) after CREDITS table break / unclear metadata hygiene.
 
 ## `rosslyn-skyline/` (8 photos)
 
@@ -162,19 +162,20 @@ Exterior reference images for 3D modeling (Wikimedia Commons). See [CREDITS.md](
 
 **Gaps:** None noted.
 
-## `metro-station/` (8 photos)
 
-**Match:** Coffered vault (prefer Metro Center), train on platform if possible
+## `metro-smithsonian/` (8 photos)
+
+**Match:** Smithsonian station (Dec 15 decision): Mall entrance, escalators, platform coffered vault, train on platform; generic WMATA waffle-vault interiors only if Smithsonian-specific are thin.
 
 **Files:**
-- `metro-center-wmata-station-jpg.jpg`
-- `metro-center-wmata-station-sign-jpg.jpg`
-- `wmata-metro-center-station-img-6458a-50103179267.jpg`
-- `metro-center-train.jpg`
-- `metro-center-station-dc-jpg.jpg`
-- `metro-center-station-washington-dc-17447255043-j.jpg`
-- `metro-center-station-washington-dc-18067813195-j.jpg`
-- `metro-center-station-1980s-postcard-jpg.jpg`
+- `smithsonian-dc-metro.jpg`
+- `smithsonian-mall-entrance.jpg`
+- `smithsonian-mall-pylon.jpg`
+- `smithsonian-platform-lines.jpg`
+- `smithsonian-station-sign.jpg`
+- `smithsonian-station-wide.jpg`
+- `smithsonian-train-orange-line.jpg`
+- `smithsonian-vault-roof-detail.jpg`
 
 **Gaps:** None noted.
 
